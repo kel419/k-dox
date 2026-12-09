@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="K-DOX Web Dev builds modern, responsive websites, online stores, and web apps for businesses and ambitious ideas."
+    />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>K-DOX Web Dev — Websites Built to Work</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="K-DOX Web Dev, home">
+        <span class="wordmark-mark">k-dox<span>.</span></span>
+        <span class="wordmark-name">K-DOX<br />WEB DEVELOPMENT</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#work">Websites</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN FOR WEBSITE PROJECTS</p>
+          <h1>Websites<br />that work<br /><span class="serif-word">for you</span><span class="period">.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro"><strong>K-DOX Web Dev</strong> builds modern, responsive websites that help businesses look professional, reach more customers, and grow online.</p>
+            <a class="text-link" href="#work">Explore website demos <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract design showing the website development process" role="img">
+          <div class="art-sun"></div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-tile tile-orange"><span>DESIGN<br />DEVELOP<br />DEPLOY.</span></div>
+          <div class="art-tile tile-lilac"><span>&lt;/&gt;</span><i></i></div>
+          <div class="art-tile tile-yellow"><span>BUILT<br />FOR YOUR<br />BUSINESS</span></div>
+          <div class="art-dot dot-one"></div>
+          <div class="art-dot dot-two"></div>
+          <span class="art-caption">PLAN · BUILD · LAUNCH</span>
+        </div>
+        <div class="hero-meta">
+          <span>BASED IN GHANA</span>
+          <span>WEBSITES · ONLINE STORES · WEB APPS</span>
+          <span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+        </div>
+      </section>
+
+      <section class="work-section section-wrap" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / WEBSITE PROJECTS</p>
+            <h2>Built for the <span class="serif-word">web.</span></h2>
+          </div>
+          <p class="section-note">A few website demos to show what’s possible.<br />Replace these with your live client projects.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All websites <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="business" aria-pressed="false">Business sites</button>
+          <button class="filter-button" type="button" data-filter="ecommerce" aria-pressed="false">Online stores</button>
+          <button class="filter-button" type="button" data-filter="webapp" aria-pressed="false">Web apps</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large" data-category="business">
+            <a class="project-visual visual-orbit" href="#contact" aria-label="Discuss a website like Akwaaba Stays">
+              <span class="concept-label">SAMPLE WEBSITE DEMO</span>
+              <div class="browser-frame">
+                <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">akwaaba-stays.example</span></div>
+                <div class="mock-site mock-site--stay">
+                  <div class="mock-nav"><strong>AKWAABA<span>.</span></strong><span>STAYS&nbsp;&nbsp; EXPERIENCES&nbsp;&nbsp; ABOUT</span><b>BOOK A STAY</b></div>
+                  <div class="mock-copy"><span class="mock-kicker">YOUR GHANAIAN GETAWAY</span><h3>Find your way<br />to <em>Ghana.</em></h3><p>Thoughtful stays. Unforgettable moments.</p><span class="mock-button">EXPLORE STAYS&nbsp; ↗</span></div>
+                  <div class="stay-scene"><i class="stay-sun"></i><i class="stay-hill"></i><i class="stay-hill stay-hill--back"></i><span>01 / CAPE COAST</span></div>
+                </div>
+              </div>
+              <span class="visual-corner">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Akwaaba Stays</h3><p>A welcoming website for a boutique hospitality brand.</p></div>
+              <span class="project-type">BUSINESS WEBSITE</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="ecommerce">
+            <a class="project-visual visual-slow" href="#contact" aria-label="Discuss an online store like Chop & Co">
+              <span class="concept-label">SAMPLE WEBSITE DEMO</span>
+              <div class="browser-frame">
+                <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">chopandco.example</span></div>
+                <div class="mock-site mock-site--chop">
+                  <div class="mock-nav"><strong>chop<span>&amp;</span>co.</strong><span>MENU&nbsp;&nbsp; OUR STORY&nbsp;&nbsp; CONTACT</span><b>ORDER ONLINE ↗</b></div>
+                  <div class="chop-copy"><span class="mock-kicker">GOOD FOOD, GOOD MOOD</span><h3>Freshly made.<br /><em>Made for you.</em></h3><p>Your favourites, ready when you are.</p><span class="mock-button">ORDER NOW&nbsp; ↗</span></div>
+                  <div class="chop-food"><i></i><span>FRESH<br />&amp; LOCAL</span><b>GH₵ 85</b></div>
+                  <span class="chop-sparkle">✳</span>
+                </div>
+              </div>
+              <span class="visual-corner">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Chop &amp; Co.</h3><p>An online ordering experience for a local food business.</p></div>
+              <span class="project-type">ONLINE STORE</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="webapp">
+            <a class="project-visual visual-index" href="#contact" aria-label="Discuss a web app like K-Dox Dashboard">
+              <span class="concept-label">SAMPLE WEBSITE DEMO</span>
+              <div class="browser-frame">
+                <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">dashboard.kdox.example</span></div>
+                <div class="mock-site mock-site--dashboard">
+                  <aside class="dashboard-side"><strong>k-dox<span>.</span></strong><span class="dashboard-active">▦ &nbsp;Overview</span><span>▤ &nbsp;Projects</span><span>◷ &nbsp;Activity</span><span>⚙ &nbsp;Settings</span><small>WORKSPACE</small><span>↗ &nbsp;View website</span></aside>
+                  <div class="dashboard-main"><div class="dashboard-top"><span>MONDAY, 08 DECEMBER</span><b>JD &nbsp; J. DOE</b></div><h3>Good morning, Jordan <em>✳</em></h3><p>Here’s what’s happening with your workspace.</p><div class="dashboard-stats"><div><small>ACTIVE PROJECTS</small><b>08</b><span>↑ 2 this month</span></div><div><small>COMPLETED</small><b>24</b><span>↑ 12% this month</span></div></div><div class="dashboard-chart"><span>PROJECT ACTIVITY</span><i></i></div></div>
+                </div>
+              </div>
+              <span class="visual-corner">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>K-Dox Dashboard</h3><p>A clean web app concept for tracking projects.</p></div>
+              <span class="project-type">WEB APP</span>
+            </div>
+          </article>
+        </div>
+        <p class="work-footnote"><span>✳</span> These are sample website demos, not claimed client projects. Replace them with your real work as it launches.</p>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 / WEBSITE SERVICES</p>
+              <h2>Your idea.<br /><span class="serif-word">Online.</span></h2>
+            </div>
+            <p class="section-note">From a first business website to a custom web app, built around your goals.</p>
+          </div>
+          <div class="service-list">
+            <article class="service-row">
+              <span class="service-number">01</span>
+              <div><h3>Business websites</h3><p>Responsive, professional websites that explain what you do and help customers get in touch.</p></div>
+              <span class="service-price">FROM GH₵ 2,500</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">02</span>
+              <div><h3>Online stores</h3><p>Product pages, shopping carts, and a smooth checkout to help you sell online.</p></div>
+              <span class="service-price">FROM GH₵ 4,500</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">03</span>
+              <div><h3>Custom web apps</h3><p>Purpose-built dashboards and web tools designed around how your business works.</p></div>
+              <span class="service-price">FROM GH₵ 7,500</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">04</span>
+              <div><h3>Website care</h3><p>Ongoing updates and maintenance to help keep your website secure and up to date.</p></div>
+              <span class="service-price">FROM GH₵ 350 / MONTH</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+          <p class="pricing-note">Prices are starting estimates in Ghana cedis (GHS). Your final quote depends on the features and scope; domain and hosting may cost extra.</p>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <div class="about-aside">
+          <p class="eyebrow">03 / ABOUT K-DOX</p>
+          <div class="about-stamp" aria-hidden="true"><span>THOUGHTFUL<br />WEB DEVELOPMENT</span><b>✳</b></div>
+        </div>
+        <div class="about-copy">
+          <h2>Let’s get your<br />business <span class="serif-word">online.</span></h2>
+          <p>K-DOX Web Dev creates websites and web applications for businesses, creators, and entrepreneurs. Every project starts by understanding what you need your website to do.</p>
+          <p>From planning and design to development and launch, you get a clear process, a mobile-friendly result, and a direct line to the person building it.</p>
+          <div class="about-tags"><span>RESPONSIVE WEBSITES</span><span>ONLINE STORES</span><span>WEB APPS</span><span>GHANA · WORLDWIDE</span></div>
+        </div>
+      </section>
+
+      <section class="testimonial-section">
+        <div class="section-wrap testimonial-inner">
+          <p class="eyebrow">04 / CLIENT REVIEWS</p>
+          <div class="testimonial-empty">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>Client feedback belongs here.<br />Reviews will be added when they’re real.</p>
+            <span class="testimonial-note">REAL CLIENTS. REAL WORDS. NO PLACEHOLDERS.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contact">
+        <p class="eyebrow">05 / START A WEBSITE PROJECT</p>
+        <div class="contact-layout">
+          <h2>Let’s build<br />something <span class="serif-word">great.</span></h2>
+          <div class="contact-details">
+            <p>Have an idea for a website, online store, or web app? Call or message K-DOX Web Dev to talk about your project.</p>
+            <a class="contact-phone" href="tel:+233530830488">053 083 0488 <span aria-hidden="true">↗</span></a>
+            <div class="contact-actions">
+              <a class="contact-button" href="tel:+233530830488">CALL NOW</a>
+              <a class="contact-button contact-button--whatsapp" href="https://wa.me/233504027764?text=Hello%20K-DOX%20Web%20Dev%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noreferrer">CHAT ON WHATSAPP ↗</a>
+            </div>
+            <div class="social-links">
+              <span>BASED IN GHANA</span>
+              <span>AVAILABLE FOR NEW PROJECTS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="footer-mark" href="#home">k-dox<span>.</span></a>
+      <span>© <span id="current-year"></span> K-DOX WEB DEV. BUILT FOR THE WEB.</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
